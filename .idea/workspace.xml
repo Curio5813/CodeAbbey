@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4530121d-d8c3-43ac-9b1d-f8762f939082" name="Changes" comment="" />
+    <list default="true" id="4530121d-d8c3-43ac-9b1d-f8762f939082" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/problem056.csv" beforeDir="false" afterPath="$PROJECT_DIR$/problem056.csv" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -74,7 +77,7 @@
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Python.problem173">
+  <component name="RunManager" selected="Python.problem056">
     <configuration name="problem056" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="CodeAbbey" />
       <option name="ENV_FILES" value="" />
@@ -201,16 +204,16 @@
       <method v="2" />
     </configuration>
     <list>
+      <item itemvalue="Python.problem056" />
       <item itemvalue="Python.problem173" />
+      <item itemvalue="Python.problem428" />
       <item itemvalue="Python.problem480" />
       <item itemvalue="Python.test01" />
-      <item itemvalue="Python.problem056" />
-      <item itemvalue="Python.problem428" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.problem173" />
         <item itemvalue="Python.problem056" />
+        <item itemvalue="Python.problem173" />
         <item itemvalue="Python.problem480" />
         <item itemvalue="Python.test01" />
         <item itemvalue="Python.problem428" />
@@ -220,7 +223,6 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PY-261.26222.68" />
         <option value="bundled-python-sdk-50341a9f1f9c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.26222.68" />
       </set>
     </attachedChunks>
@@ -261,7 +263,9 @@
       <workItem from="1784612502873" duration="728000" />
       <workItem from="1784615178444" duration="29180000" />
       <workItem from="1784718703122" duration="12259000" />
-      <workItem from="1784739027343" duration="17219000" />
+      <workItem from="1784739027343" duration="18155000" />
+      <workItem from="1784818553475" duration="1269000" />
+      <workItem from="1784899049190" duration="87000" />
     </task>
     <servers />
   </component>
