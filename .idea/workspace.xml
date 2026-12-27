@@ -6,6 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="4530121d-d8c3-43ac-9b1d-f8762f939082" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/problem060.py" beforeDir="false" afterPath="$PROJECT_DIR$/problem060.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,60 +38,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000001374" />
-      <entry key="S2" value="1.0009682186815472" />
-      <entry key="S5" value="1.272626311815365" />
-      <entry key="S10" value="3.228896246460247" />
-      <entry key="S30" value="12.569719844269748" />
-      <entry key="S60" value="26.273805502198837" />
-      <entry key="M2" value="49.73516468121783" />
-      <entry key="M5" value="82.32480321173814" />
-      <entry key="M10" value="99.34459362248545" />
-      <entry key="M15" value="105.9876946216206" />
-      <entry key="M30" value="113.18936178451708" />
-      <entry key="H1" value="117.01523071840042" />
-      <entry key="H2" value="118.9873203074302" />
-      <entry key="H4" value="119.98853126641383" />
-      <entry key="D1" value="120.83070480332368" />
-      <entry key="W1" value="120.97579734889138" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000086904" />
+      <entry key="S10" value="1.0000044842233027" />
+      <entry key="S30" value="1.0372425961711793" />
+      <entry key="S60" value="1.4312908663351152" />
+      <entry key="M2" value="2.9591195137916677" />
+      <entry key="M5" value="12.645141366660605" />
+      <entry key="M10" value="37.948620140627895" />
+      <entry key="M15" value="59.232195367081154" />
+      <entry key="M30" value="95.2840346674357" />
+      <entry key="H1" value="121.98749130361554" />
+      <entry key="H2" value="138.30558322974633" />
+      <entry key="H4" value="147.33466738932526" />
+      <entry key="D1" value="155.34301377711478" />
+      <entry key="W1" value="156.76213293078993" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0021306432774175E-152" />
-      <entry key="MS500" value="4.158158832627268E-31" />
-      <entry key="S2" value="4.214341326975781E-8" />
-      <entry key="S5" value="0.002078920889855216" />
-      <entry key="S10" value="0.07847085964397495" />
-      <entry key="S30" value="0.9350365551740647" />
-      <entry key="S60" value="1.926752974528845" />
-      <entry key="M2" value="3.0870677630485006" />
-      <entry key="M5" value="4.456881682955756" />
-      <entry key="M10" value="5.140709383296285" />
-      <entry key="M15" value="5.405179340522777" />
-      <entry key="M30" value="5.690914219099531" />
-      <entry key="H1" value="5.8423995845513605" />
-      <entry key="H2" value="5.9204173115682535" />
-      <entry key="H4" value="5.960010723402673" />
-      <entry key="D1" value="5.993307431346662" />
-      <entry key="W1" value="5.999043238054525" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.318419859489131E-205" />
+      <entry key="S5" value="2.5943162488791472E-82" />
+      <entry key="S10" value="2.772048896444314E-41" />
+      <entry key="S30" value="6.60986742186753E-14" />
+      <entry key="S60" value="5.12280845337956E-7" />
+      <entry key="M2" value="0.0015917952422938627" />
+      <entry key="M5" value="0.21575830462426734" />
+      <entry key="M10" value="1.131074628728885" />
+      <entry key="M15" value="1.9699517091174843" />
+      <entry key="M30" value="3.4356172558928098" />
+      <entry key="H1" value="4.539443601403206" />
+      <entry key="H2" value="5.2186479921733016" />
+      <entry key="H4" value="5.595641508745389" />
+      <entry key="D1" value="5.930623617487447" />
+      <entry key="W1" value="5.990039397638502" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9460576467255959" />
-      <entry key="MS500" value="0.9889709163810655" />
-      <entry key="S2" value="0.998193889641236" />
-      <entry key="S5" value="1.2728003750529349" />
-      <entry key="S10" value="3.2995197998731376" />
-      <entry key="S30" value="13.479232376335531" />
-      <entry key="S60" value="28.17256912824207" />
-      <entry key="M2" value="52.79744334183132" />
-      <entry key="M5" value="86.76600838576523" />
-      <entry key="M10" value="104.47595090376139" />
-      <entry key="M15" value="111.38624276143621" />
-      <entry key="M30" value="118.87674461901003" />
-      <entry key="H1" value="122.8558071015183" />
-      <entry key="H2" value="124.90681117011259" />
-      <entry key="H4" value="125.94807499280053" />
-      <entry key="D1" value="126.82393387264857" />
-      <entry key="W1" value="126.97482937934319" />
+      <entry key="MS100" value="2.1430128108795128E-5" />
+      <entry key="MS500" value="0.11646755366309663" />
+      <entry key="S2" value="0.5841861257093424" />
+      <entry key="S5" value="0.806529942686982" />
+      <entry key="S10" value="0.8980739236504033" />
+      <entry key="S30" value="1.000010098801806" />
+      <entry key="S60" value="1.401840086099573" />
+      <entry key="M2" value="2.927599818050294" />
+      <entry key="M5" value="12.823790432127565" />
+      <entry key="M10" value="39.04625405955872" />
+      <entry key="M15" value="61.173710852666495" />
+      <entry key="M30" value="98.70101436666917" />
+      <entry key="H1" value="126.51615087086597" />
+      <entry key="H2" value="143.51841493558203" />
+      <entry key="H4" value="152.92728644049086" />
+      <entry key="D1" value="161.2731170223106" />
+      <entry key="W1" value="162.75209757209518" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -104,40 +105,41 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.problem019.executor&quot;: &quot;Run&quot;,
-    &quot;Python.problem022.executor&quot;: &quot;Run&quot;,
-    &quot;Python.problem036.executor&quot;: &quot;Run&quot;,
-    &quot;Python.problem056.executor&quot;: &quot;Run&quot;,
-    &quot;Python.problem089.executor&quot;: &quot;Run&quot;,
-    &quot;Python.problem098.executor&quot;: &quot;Run&quot;,
-    &quot;Python.problem121.executor&quot;: &quot;Run&quot;,
-    &quot;Python.problem149.executor&quot;: &quot;Run&quot;,
-    &quot;Python.problem173.executor&quot;: &quot;Run&quot;,
-    &quot;Python.problem359.executor&quot;: &quot;Run&quot;,
-    &quot;Python.problem385.executor&quot;: &quot;Run&quot;,
-    &quot;Python.problem428.executor&quot;: &quot;Run&quot;,
-    &quot;Python.problem480.executor&quot;: &quot;Run&quot;,
-    &quot;Python.test01.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/marcos/Documentos/Computacao/Python/Personal&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyWorkspaceStructureConfigurable&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.problem019.executor": "Run",
+    "Python.problem022.executor": "Run",
+    "Python.problem036.executor": "Run",
+    "Python.problem056.executor": "Run",
+    "Python.problem060.executor": "Run",
+    "Python.problem089.executor": "Run",
+    "Python.problem098.executor": "Run",
+    "Python.problem121.executor": "Run",
+    "Python.problem149.executor": "Run",
+    "Python.problem173.executor": "Run",
+    "Python.problem359.executor": "Run",
+    "Python.problem385.executor": "Run",
+    "Python.problem428.executor": "Run",
+    "Python.problem480.executor": "Run",
+    "Python.test01.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/home/marcos/Documentos/Computacao/Python/Personal",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyWorkspaceStructureConfigurable",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
-  <component name="RunManager" selected="Python.problem022">
+}]]></component>
+  <component name="RunManager" selected="Python.problem060">
     <configuration name="problem022" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="CodeAbbey" />
       <option name="ENV_FILES" value="" />
@@ -180,6 +182,31 @@
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/problem056.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="problem060" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="CodeAbbey" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/problem060.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -238,45 +265,20 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="test01" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="CodeAbbey" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/test01.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <list>
+      <item itemvalue="Python.problem060" />
       <item itemvalue="Python.problem022" />
       <item itemvalue="Python.problem056" />
       <item itemvalue="Python.problem173" />
       <item itemvalue="Python.problem480" />
-      <item itemvalue="Python.test01" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.problem060" />
         <item itemvalue="Python.problem022" />
         <item itemvalue="Python.problem056" />
         <item itemvalue="Python.problem173" />
         <item itemvalue="Python.problem480" />
-        <item itemvalue="Python.test01" />
       </list>
     </recent_temporary>
   </component>
@@ -341,13 +343,15 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/CodeAbbey$problem480.coverage" NAME="problem480 Coverage Results" MODIFIED="1784543997893" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/CodeAbbey$problem428.coverage" NAME="problem428 Coverage Results" MODIFIED="1783968212339" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/CodeAbbey$problem359.coverage" NAME="problem359 Coverage Results" MODIFIED="1755103639847" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/CodeAbbey$test01.coverage" NAME="test01 Coverage Results" MODIFIED="1784543032930" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/CodeAbbey$problem098.coverage" NAME="problem098 Coverage Results" MODIFIED="1783019835287" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/CodeAbbey$problem022.coverage" NAME="problem022 Coverage Results" MODIFIED="1798331630674" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/CodeAbbey$problem149.coverage" NAME="problem149 Coverage Results" MODIFIED="1783950839512" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/CodeAbbey$problem056.coverage" NAME="problem056 Coverage Results" MODIFIED="1789800031973" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/CodeAbbey$problem060.coverage" NAME="problem060 Coverage Results" MODIFIED="1798332821493" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/CodeAbbey$problem428.coverage" NAME="problem428 Coverage Results" MODIFIED="1783968212339" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/CodeAbbey$problem019.coverage" NAME="problem019 Coverage Results" MODIFIED="1755103663816" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/CodeAbbey$problem173.coverage" NAME="problem173 Coverage Results" MODIFIED="1784781087248" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/CodeAbbey$problem056.coverage" NAME="problem056 Coverage Results" MODIFIED="1789800031973" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
